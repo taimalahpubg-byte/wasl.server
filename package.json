@@ -1,0 +1,1 @@
+{"name":"wasl-server","private":true,"scripts":{"start":"node server.js"},"engines":{"node":"24.x"},"dependencies":{"ws":"8.18.3","libsql":"^0.5.0"}}
